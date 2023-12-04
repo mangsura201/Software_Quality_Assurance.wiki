@@ -89,5 +89,55 @@ Here are some pros and cons for better understanding why should we use sphinx or
 - Less Suitable for Simple Projects
 - Customization Challenges
 
+---
+
+
+
+<div align="center">
+  <h1>JsDoc : Documentation Tool</h1>
+</div>
+
+**Short Description:**
+JSDoc is a popular documentation tool for JavaScript. It allows adding comments to any code and generates documentation from those comments. By adding specially formatted comments directly within JavaScript source code, JSDoc enables automatic generation of comprehensive documentation. This tool promotes consistency in documentation style, enhances code readability, and facilitates communication among developers. With JSDoc, we can document functions, variables, classes, and more, providing essential information such as parameters, return types, and usage examples.
+
+## How to Work with JSDoc
+
+### Installation:
+
+Install JSDoc globally using npm:
+
+
+<div align="center">npm install -g jsdoc</div>
+
+---
+
+###  Basic Uses:
+	Add JSDoc comment to JavaScript code.
+Run JSDoc to generate documentation
+ 
+jsdoc yourfile.js
+
+---
+
+### Configure JSDoc:
+	Create a configuration file (jsdoc.json) for more control.
+	Customize settings like output directory, source files, etc.
+
+## Advantages of JSDoc:
+	- Automated documentation: Generates documentation automatically from comments, reducing manual effort.
+	- Standardized format: Follows a standardized format for documenting JavaScript code, making it easy to read and understand.
+	- Integrated with IDEs: Many integrated development environments (IDEs) support JSDoc, providing inline documentation as we code.
+	- Readability: Improves code readability by providing a clear and structured way to document functions, variables, and classes.
+
+---
+
+## Disadvantages of JSDoc:
+	- Learning Curve: Learning the syntax and tags of JSDoc may require some initial efforts.
+	- Maintenance: Requires regular updates to keep documentation in sync with code changes.
+	- Overhead: For smaller projects or quick scripts, the overhead of adding detailed comments might be considered unnecessary.
+	- Limited Type Inference: While JSDoc provides type annotations, it doesn’t perform type checking like TypeScript. It relies on the 
+          developer to provide accurate information.
+
+
 
 
