@@ -4,7 +4,7 @@
 **Date:** 5th December 2023  
 **Location:** Google Meet (Online)
 
-![Alt text](/[path/to/example.jpg](https://www.freepik.com/free-vector/flat-hand-drawn-time-management-illustration_12150870.htm#query=meeting%20minutes&position=30&from_view=keyword&track=ais&uuid=3898850e-902c-402f-9658-62fa4ab9da3e) "Optional title")
+![Alt text](https://www.freepik.com/free-vector/flat-hand-drawn-time-management-illustration_12150870.htm#query=meeting%20minutes&position=30&from_view=keyword&track=ais&uuid=3898850e-902c-402f-9658-62fa4ab9da3e "Optional title")
 
 
 ## Attendees
