@@ -5,7 +5,6 @@
 **Location:** Google Meet (Online)
 
 
-![Alt text](\D:\4-2\CSE_455_Software Quality Assurance\Project\meeting_minutes.jpg)
 
 
 ## Attendees
