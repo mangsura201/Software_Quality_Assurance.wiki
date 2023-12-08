@@ -4,7 +4,9 @@
 **Date:** 5th December 2023  
 **Location:** Google Meet (Online)
 
-![Alt text](D:\4-2\CSE_455_Software Quality Assurance\Project\meeting_minutes)
+
+![Alt text](D:\4-2\CSE_455_Software Quality Assurance\Project\meeting_minutes.jpg "Optional title")
+
 
 
 ## Attendees
