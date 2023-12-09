@@ -184,3 +184,32 @@ The online banking system is designed to operate on standard computing hardware,
 - Smartphones
 
 Users, including General Users, Administrators, Loaners, Jakat-givers, and Jakat-takers, can access the system from various devices with internet connectivity.
+
+# 2.3.2 Software Requirements
+
+To interact with the online banking system, users should have access to standard web browsers, including:
+
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+
+Administrators responsible for system management may require additional software tools for system configuration and monitoring.
+
+# 2.3.3 Network Infrastructure
+
+The online banking system relies on a stable and secure network connection to ensure seamless communication between users and the system components. Users can access the system through:
+
+- Wired internet connections
+- Wi-Fi networks
+- Mobile data networks
+
+Security protocols, including encryption and secure sockets layer (SSL) certificates, are implemented to protect data during transmission over the network.
+
+# 2.3.4 Security Measures
+
+Ensuring the security of user data and transactions is a top priority for the online banking system. The following security measures are implemented:
+
+- Data encryption protocols to protect sensitive information.
+- Secure user authentication methods, including multi-factor authentication.
+- Regular security audits and updates to address potential vulnerabilities.
+- Access controls to restrict unauthorized access to system components.
