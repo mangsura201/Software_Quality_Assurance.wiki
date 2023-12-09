@@ -40,3 +40,47 @@ Requirements are cross-referenced using unique identifiers for easy traceability
 ## 1.3 Intended Audience
 
 The intended audience for the "Online Banking System" project includes project managers, development teams, business analysts, quality assurance professionals, security analysts, compliance officers, and system administrators. Each stakeholder plays a crucial role in the successful development, implementation, and maintenance of the online banking system.
+
+## 1.4 Intended Use
+
+The "Online Banking System" project aims to develop a secure and user-friendly platform for customers and financial institutions to conduct various banking activities electronically. This system will revolutionize the banking experience by offering anytime, anywhere access to account information and transactions, making it more convenient and efficient for both customers and banks.
+
+### Specific Intended Uses
+
+#### For Customers:
+- **Account Management:** View account balances, transaction history, statements, and manage multiple accounts.
+- **Fund Transfers:** Transfer funds between accounts, send money to other individuals or businesses, and schedule recurring payments.
+- **Bill Payments:** Pay bills online directly to various service providers.
+- **Investments:** Buy and sell investments, manage investment portfolios, and track investment performance.
+- **Loans and Credit Cards:** Apply for loans and credit cards, manage existing loans and credit card accounts, and make payments.
+- **Customer Support:** Access online support resources, contact customer service representatives, and report issues.
+
+#### For Financial Institutions:
+- **Reduced Operational Costs:** Automate manual tasks, improve efficiency, and reduce reliance on physical branches.
+- **Increased Customer Engagement:** Offer 24/7 access to banking services, attract new customers, and improve customer satisfaction.
+- **Enhanced Security:** Implement robust security measures to protect customer data and prevent fraud.
+- **Personalization:** Tailor offerings and services to individual customer needs and preferences.
+- **Data Analytics:** Gain valuable insights into customer behavior and use data to improve product development and marketing strategies.
+
+## 1.5 Product Scope
+
+The Online Banking System is a comprehensive software solution designed to facilitate seamless and secure financial transactions and account management for users through digital channels. The primary objectives and goals of the system are aligned with enhancing customer experience, improving operational efficiency, and advancing the overall strategic objectives of the financial institution.
+
+### 1.5.1 Purpose
+
+The Online Banking System aims to provide customers with convenient access to a range of banking services through web and mobile platforms. This includes features such as fund transfers, bill payments, account balance inquiries, transaction history reviews, and account management functionalities.
+
+### 1.5.2 Benefits
+
+- **Convenience:** Enable customers to perform banking activities anytime, anywhere, reducing the need for physical branch visits.
+- **Efficiency:** Streamline and automate various banking processes, reducing manual efforts and improving operational efficiency.
+- **Customer Satisfaction:** Enhance overall customer satisfaction by offering a user-friendly interface, quick access to information, and prompt transaction processing.
+- **Security:** Implement robust security measures to safeguard customer data and financial transactions, building trust in online banking services.
+
+### 1.5.3 Objectives
+
+- **User Engagement:** Increase customer engagement by providing a feature-rich and intuitive interface that encourages regular usage of online banking services.
+- **Transaction Accuracy:** Ensure the accuracy and reliability of financial transactions to build customer confidence in the online banking platform.
+- **Security Measures:** Implement multi-layered security protocols to protect against cyber threats and unauthorized access.
+- **Operational Efficiency:** Improve internal processes by automating routine tasks, reducing paperwork, and minimizing the risk of errors.
+
