@@ -84,3 +84,44 @@ The Online Banking System aims to provide customers with convenient access to a 
 - **Security Measures:** Implement multi-layered security protocols to protect against cyber threats and unauthorized access.
 - **Operational Efficiency:** Improve internal processes by automating routine tasks, reducing paperwork, and minimizing the risk of errors.
 
+
+## 1.5.4 Goals
+
+The development and deployment of the Online Banking System directly contribute to the achievement of the following corporate goals:
+
+- **Digital Transformation:** Embrace technology to transform traditional banking methods, aligning with the industry’s shift towards digital solutions.
+- **Customer-Centric Approach:** Prioritize customer needs and preferences by providing a user-friendly and accessible platform for financial interactions.
+- **Operational Excellence:** Enhance operational efficiency by leveraging technology to streamline processes and reduce manual intervention.
+- **Risk Management:** Mitigate security risks associated with online transactions through the implementation of state-of-the-art security measures.
+
+In summary, the Online Banking System plays a crucial role in helping the organization to fulfill its commitment to providing modern, secure, and convenient financial services, ultimately contributing to the growth and success of the institution in the digital age.
+
+## 1.6 Risk Definition
+
+# Chapter 2: Overall Description
+
+## 2.1 User Classes and Characteristics
+
+In this section, we can see and understand all over the system’s class in the online banking system, and our users are specified by General User, Administrator, Loaner, Jakat-giver, and Jakat-taker. In this section, we explore the various user classes that interact with the online banking system, each characterized by specific roles and functionalities.
+
+### 2.1.1 User class: General User
+
+The General User represents individuals who use the online banking system for standard banking activities. They have access to features such as account balance inquiries, fund transfers, transaction history, and account management.
+
+### 2.1.2 User class: Administrator
+
+The Administrator is responsible for managing and maintaining the overall functionality of the online banking system. They have privileged access to system settings, user accounts, and can perform administrative tasks such as user account creation, deletion, and system configuration.
+
+### 2.1.3 User class: Loaner
+
+The Loaner class includes users who apply for and manage loans through the online banking system. They can submit loan applications, view loan status, and manage loan repayments.
+
+### 2.1.4 User class: Jakat-giver
+
+Jakat-givers are users who participate in charitable activities through the online banking system. They can make donations, contribute to charitable funds, and track their charitable transactions.
+
+### 2.1.5 User class: Jakat-taker
+
+Jakat-takers are individuals or entities that receive charitable contributions through the online banking system. They can access funds donated to them, view transaction details, and manage their charitable activities.
+
+
