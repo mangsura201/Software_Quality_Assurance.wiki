@@ -85,7 +85,7 @@ The Online Banking System aims to provide customers with convenient access to a 
 - **Operational Efficiency:** Improve internal processes by automating routine tasks, reducing paperwork, and minimizing the risk of errors.
 
 
-## 1.5.4 Goals
+### 1.5.4 Goals
 
 The development and deployment of the Online Banking System directly contribute to the achievement of the following corporate goals:
 
@@ -96,7 +96,7 @@ The development and deployment of the Online Banking System directly contribute 
 
 In summary, the Online Banking System plays a crucial role in helping the organization to fulfill its commitment to providing modern, secure, and convenient financial services, ultimately contributing to the growth and success of the institution in the digital age.
 
-# 1.6 Risk Definition
+## 1.6 Risk Definition
 
 The typical risks that an Online Banking System will encounter are:
 
@@ -198,7 +198,7 @@ The online banking system is designed to operate on standard computing hardware,
 
 Users, including General Users, Administrators, Loaners, Jakat-givers, and Jakat-takers, can access the system from various devices with internet connectivity.
 
-# 2.3.2 Software Requirements
+### 2.3.2 Software Requirements
 
 To interact with the online banking system, users should have access to standard web browsers, including:
 
@@ -208,7 +208,7 @@ To interact with the online banking system, users should have access to standard
 
 Administrators responsible for system management may require additional software tools for system configuration and monitoring.
 
-# 2.3.3 Network Infrastructure
+### 2.3.3 Network Infrastructure
 
 The online banking system relies on a stable and secure network connection to ensure seamless communication between users and the system components. Users can access the system through:
 
@@ -218,7 +218,7 @@ The online banking system relies on a stable and secure network connection to en
 
 Security protocols, including encryption and secure sockets layer (SSL) certificates, are implemented to protect data during transmission over the network.
 
-# 2.3.4 Security Measures
+### 2.3.4 Security Measures
 
 Ensuring the security of user data and transactions is a top priority for the online banking system. The following security measures are implemented:
 
