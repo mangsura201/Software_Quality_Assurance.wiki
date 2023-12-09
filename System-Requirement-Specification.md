@@ -96,7 +96,20 @@ The development and deployment of the Online Banking System directly contribute 
 
 In summary, the Online Banking System plays a crucial role in helping the organization to fulfill its commitment to providing modern, secure, and convenient financial services, ultimately contributing to the growth and success of the institution in the digital age.
 
-## 1.6 Risk Definition
+# 1.6 Risk Definition
+
+The typical risks that an Online Banking System will encounter are:
+
+- **Online Security Breach:** One of the biggest problems that come with the online world is its security risks. There are many threats that are present in the digital universe. Hackers can breach the network and gain unprecedented access to sensitive information such as bank data and customer’s credit card information. Our Online Banking website must be adequately protected.
+
+- **Operational Risks:** Operational risks pertain to potential disruptions, failures, or inefficiencies in the day-to-day functioning of the online banking system. These risks can arise from internal processes, system failures, or external events.
+
+- **Fraud Risks:** Fraud risks encompass the potential for deceptive or dishonest activities that could result in financial losses for the online banking system or its users.
+
+- **Technology Risks:** Technology risks involve challenges related to the use, maintenance, and adaptation of technological infrastructure within the online banking system. This includes risks associated with software vulnerabilities, system upgrades, and technological obsolescence.
+
+- **User Experience Risks:** User experience risks involve factors that could diminish the overall satisfaction and usability of the online banking system for its users.
+
 
 # Chapter 2: Overall Description
 
