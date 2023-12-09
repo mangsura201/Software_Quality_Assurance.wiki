@@ -125,3 +125,42 @@ Jakat-givers are users who participate in charitable activities through the onli
 Jakat-takers are individuals or entities that receive charitable contributions through the online banking system. They can access funds donated to them, view transaction details, and manage their charitable activities.
 
 
+2.2	User Needs
+In this section, we outline the specific needs and requirements of each user class in the online banking system based on their roles and functionalities.
+2.2.1	General User Needs
+General Users require a user-friendly interface that facilitates seamless navigation for standard banking activities. Key needs include:
+•	Access to account balance information.
+•	Ability to perform fund transfers between accounts.
+•	View transaction history for accurate record-keeping.
+•	Efficient account management functionalities.
+2.2.2	Administrator Needs
+Administrators have distinct needs related to system management and configuration. Their requirements are:
+•	Privileged access to system settings and configurations.
+•	User account management, including creation and deletion.
+•	Oversight of system-wide functionalities and security measures.
+2.2.3	Loaner Needs
+Users in the Loaner class necessitate features to manage their loan-related activities. Their needs include:
+•	Submission and tracking of loan applications.
+•	Real-time updates on loan status.
+•	Convenient management of loan repayments.
+2.2.4	Jakat-giver Needs
+Jakat-givers engage in charitable activities through the online banking system. Their needs encompass:
+•	Secure and user-friendly donation processes.
+•	Contribution to specific charitable funds.
+•	Tracking and reporting of charitable transactions.
+2.2.5	Jakat-taker Needs
+Jakat-takers, entities receiving charitable contributions, have specific needs, including:
+•	Access to funds donated to them securely.
+•	Visibility into transaction details for transparency.
+•	Tools to manage and report on received charitable contributions.
+2.3	Operating Environment
+The operating environment of the online banking system encompasses the hardware, software, and network infrastructure required to ensure optimal functionality and performance. Additionally, security measures are implemented to safeguard user data and maintain the integrity of transactions.
+2.3.1	Hardware Requirements
+The online banking system is designed to operate on standard computing hardware, including but not limited to:
+•	Desktop computers
+•	Laptops
+•	Tablets
+•	Smartphones
+Users, including General Users, Administrators, Loaners, Jakat-givers, and Jakat-takers, can access the system from various devices with internet connectivity.
+
+
