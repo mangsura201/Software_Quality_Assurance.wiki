@@ -113,7 +113,11 @@ The typical risks that an Online Banking System will encounter are:
 
 # Chapter 2: Overall Description
 
+---
+
 ## 2.1 User Classes and Characteristics
+
+---
 
 In this section, we can see and understand all over the system’s class in the online banking system, and our users are specified by General User, Administrator, Loaner, Jakat-giver, and Jakat-taker. In this section, we explore the various user classes that interact with the online banking system, each characterized by specific roles and functionalities.
 
@@ -139,6 +143,8 @@ Jakat-takers are individuals or entities that receive charitable contributions t
 
 
 ## 2.2 User Needs
+
+---
 
 In this section, we outline the specific needs and requirements of each user class in the online banking system based on their roles and functionalities.
 
@@ -185,6 +191,8 @@ Jakat-takers, entities receiving charitable contributions, have specific needs, 
 
 ## 2.3 Operating Environment
 
+---
+
 The operating environment of the online banking system encompasses the hardware, software, and network infrastructure required to ensure optimal functionality and performance. Additionally, security measures are implemented to safeguard user data and maintain the integrity of transactions.
 
 ### 2.3.1 Hardware Requirements
@@ -226,3 +234,331 @@ Ensuring the security of user data and transactions is a top priority for the on
 - Secure user authentication methods, including multi-factor authentication.
 - Regular security audits and updates to address potential vulnerabilities.
 - Access controls to restrict unauthorized access to system components.
+
+
+### 2.4 Constraints
+
+---
+
+This section outlines constraints and limitations for system stability, security, and compliance.
+
+#### 2.4.1 Regulatory Compliance
+- Adherence to GDPR, PCI DSS, and other financial regulations.
+
+#### 2.4.2 Security and Privacy Concerns
+- Robust encryption mechanisms
+- Strict access controls
+- Compliance with secure coding practices
+
+#### 2.4.3 Technological Constraints
+- Compatibility with browsers and operating systems
+- System scalability
+- Dependence on third-party services
+
+#### 2.4.4 Usability and Accessibility
+- Design considerations for accessibility
+- Regular user testing and feedback
+
+#### 2.4.5 Resource Limitations
+- Budget limitations
+- Availability of skilled personnel
+
+### 2.5 Assumptions
+
+---
+
+This section lists assumptions made during the development and implementation of the online banking system.
+
+#### 2.5.1 User Internet Connectivity
+- Stable and reliable internet connectivity
+
+#### 2.5.2 Device Compatibility
+- Compatibility with common web browsers
+
+#### 2.5.3 Security Awareness
+- Basic level of security awareness
+
+#### 2.5.4 Regulatory Compliance
+- Compliance with relevant regulations
+
+#### 2.5.5 System Maintenance
+- Regular maintenance activities
+
+#### 2.5.6 User Training
+- Adequate training and support for users
+
+#### 2.5.7 Data Accuracy
+- Users responsible for accurate data entry
+
+Subsequent sections will detail specific features, implementation details, and testing strategies to ensure the online banking system aligns with these assumptions and meets user expectations.
+
+
+# Chapter 3
+
+---
+
+## System Features
+
+In this section, we explore the features of the "Online Banking System."
+
+### 3.1 Loan Management
+
+---
+
+The loan management feature is a critical component of the online banking system, providing users with the ability to apply for and manage loans seamlessly. Users can initiate loan applications, track the status of their requests, and access detailed information about their existing loans.
+
+### 3.2 Currency Conversion
+The Currency Conversion feature empowers users to conduct transactions in multiple currencies within the Online Banking System. Users can seamlessly convert funds from one currency to another, leveraging real-time exchange rates.
+
+### 3.3 Bank Account Management
+This section includes various phases:
+
+- Users can view balances, transaction histories, and account details.
+- Access to detailed transaction logs with filtering and search options.
+- Download or view monthly/annual statements.
+- Customizable alerts for transactions, low balances, etc.
+
+### 3.4 Money Transfer
+- Internal Transfers: Transfer funds between the user’s own accounts.
+- External Transfers: Send money to other accounts within the same bank or to accounts in other banks.
+- Scheduled Transfers: Set up recurring transfers for bills or savings.
+
+### 3.5 Bill Payment
+- Online Bill Payment: Pay utility bills, credit card bills, loans, etc., directly from the online banking platform.
+- Scheduled Payments: Set up automatic bill payments on specific dates.
+
+### 3.6 Customer Feedback and Survey
+The Customer Feedback and Survey feature enriches the Online Banking System by fostering a direct line of communication between users and the platform. Users are encouraged to share their experiences, suggestions, and concerns through feedback forms and surveys.
+
+### 3.7 Account Services
+- Credit Card Management: View credit card details, statements, and make credit card payments.
+- Loan Applications: Apply for loans or view loan details.
+- Investment Services: Access to investment portfolios, market updates, and investment account management.
+
+### 3.8 Reporting and Analytics
+- Spending Analysis: Tools to categorize and analyze spending patterns.
+- Financial Planning: Budgeting tools, savings goals, and financial calculators.
+
+### 3.9 Zakat Calculation and Management
+The Zakat Calculation and Management feature in the Online Banking System caters to users adhering to Islamic financial principles. This functionality automates the calculation of Zakat, the mandatory charitable contribution, based on eligible assets and income. Users can conveniently view their Zakat obligations, track historical payments, and receive timely reminders for fulfilling this religious duty.
+
+### 3.10 Multi-User Access
+The Multi-User Access feature enhances the collaborative and shared functionality of the Online Banking System by allowing multiple users to access a single account or set of accounts. This capability is particularly valuable for joint account holders, businesses, and families. Each user is granted specific permissions and roles, enabling secure and controlled access to financial information.
+
+
+# Chapter 4: Requirements
+
+## 4.1 Functional Requirements
+
+### User Story for Currency Conversion:
+
+---
+
+As a customer, I want to convert an amount from one currency to another so I can understand its value in my local currency.
+
+**Success:**
+- The system displays the converted amount accurately.
+- Updates the conversion rate automatically.
+- The user receives accurate and complete information in the notifications.
+
+**Failure:**
+- The system displays an error message if the requested currency is not supported.
+- The system displays an error message if the user enters a negative amount.
+- The user receives inaccurate or incomplete information in the notifications.
+
+### User Story for Loan Management:
+
+---
+
+As a customer, I want to apply for a loan online so I can easily and conveniently access financing options without visiting a branch.
+
+**Success:**
+- The system provides a user-friendly online loan application form.
+- The user can choose from different loan types and compare interest rates and terms.
+- The system allows uploading required documents securely.
+- User receives a confirmation of the application.
+
+**Failure:**
+- The online application process is complex.
+- The user cannot find the loan type they are looking for.
+- The page can’t load.
+- No internet connection.
+
+### User Story for Bank Account Management:
+
+---
+
+As a bank account holder, I want to check my account balance so that I can monitor my financial transactions and account status.
+
+**Success:**
+- You can check your account balance.
+- You can monitor your financial transactions and account status.
+- You can also view and download your monthly/annual statements.
+
+**Failure:**
+- Showing the message - "No account found."
+- No internet connection.
+- The page can’t load.
+
+### User Story for Money Transfer:
+
+---
+
+As a busy professional, I want to be able to transfer money swiftly and securely through the online banking system, so that I can manage my financial transactions efficiently.
+
+**Success:**
+- You can transfer money between your own accounts.
+- You can also transfer money to other accounts within the same bank or to accounts in other banks.
+
+**Failure:**
+- Insufficient amount of money in your account.
+- Showing the message - "The recipient’s account number is invalid."
+- Please connect to the internet.
+
+### User Story for Bill Payment:
+
+---
+
+As a bank account holder, I want to pay my bills online so that I can efficiently manage my financial transactions.
+
+**Success:**
+- You can conveniently pay your bills online.
+- You can efficiently manage your financial transactions.
+- You receive a confirmation of successful bill payment.
+
+**Failure:**
+- Showing the message - "Payment unsuccessful, please try again."
+- Insufficient funds in the account.
+- Biller information is incorrect or inaccessible.
+
+### User Story for Customer Feedback and Survey:
+
+---
+
+As a customer, I want to provide feedback and participate in surveys, so that I can share my opinions and help improve the services.
+
+**Success:**
+- You can easily provide feedback on the services.
+- You have the option to participate in surveys to express your opinions.
+- Your feedback is acknowledged, and improvements are made based on customer input.
+
+**Failure:**
+- Technical issues preventing submission of feedback.
+- Survey completion is interrupted due to system errors.
+- Lack of acknowledgment or response to submitted feedback.
+
+### User Story for Account Services:
+
+---
+
+As a banking customer, I want to add money to my savings and checking accounts effortlessly through the online banking system.
+
+**Success:**
+- You can add money to your accounts.
+- You can check your accounts effortlessly.
+
+**Failure:**
+- Showing the message - "No account found."
+- No internet connection.
+- The page can’t load.
+
+### User Story for Reporting and Analytics:
+
+---
+
+As a user, I want to analyze my spending patterns using the Reporting and Analytics features of the online banking system.
+
+**Success:**
+- The user can access the "Spending Analysis" section and choose a specific time period for the report.
+- The system generates a visually appealing chart depicting spending categories and their respective proportions.
+- The user can drill down into specific categories for more detailed information.
+
+**Failure:**
+- If there is insufficient data for the selected time period, the system should display a message indicating a lack of data and suggest adjusting the time range.
+- In case of a technical issue, the system should display an error message and provide guidance on what steps the user can take or whom to contact for support.
+
+### User Story for Zakat Calculation and Management:
+
+---
+
+As a Muslim user of the online banking system, I want to calculate and manage my Zakat easily and conveniently within the platform so that I can fulfill my religious obligation accurately and efficiently.
+
+**Success:**
+- Users can successfully calculate their Zakat using the provided information.
+- The Zakat calculation is accurate and complies with Islamic Sharia principles.
+- Users can easily review and understand the Zakat calculation details.
+- Users can save their Zakat calculations and access them later.
+- Users can schedule and pay Zakat directly through the platform.
+- Users can track their Zakat donations and history.
+
+**Failure:**
+- Faces technical difficulties during Zakat calculation.
+- The Zakat calculation is inaccurate due to errors in the system or user input.
+- Users are unable to save their Zakat calculations or access them later.
+- Scheduled Zakat payments fail to process properly.
+
+### User Story for Multi-user Access:
+
+---
+
+As a primary account holder of the online banking system, I want to enable collaborative financial management by providing multiple users with access to the account. This includes the ability for users to collaborate on transactions, view shared financial data, and maintain individual profiles within the shared account.
+
+**Success:**
+- The primary account holder can register multiple users, each with a distinct profile containing personal information.
+- Users with access to the shared account can initiate and collaborate on transactions.
+- Users can customize their profile settings, including display names and notification preferences.
+
+**Failure:**
+- Users can be unable to log in due to authentication failures.
+- The primary account holder can mistakenly assign incorrect permission levels to users, leading to unauthorized access or restricted functionality.
+
+
+
+### 4.2 Non-Functional Requirements
+
+---
+
+#### 4.2.1 Performance Requirements
+- Perform a Fund Transfer within 10 seconds.
+- Generate Monthly Account Statements within 20 seconds.
+- Initiate Loan Approval Process within 30 seconds.
+- Retrieve Account Balance within 5 seconds.
+- Complete Bill Payment Transactions within 15 seconds.
+- Process Currency Conversion within 10 seconds.
+- Process Zakat Calculation within 10 seconds.
+- Generate Year-End Tax Statements within 25 seconds.
+
+#### 4.2.2 Safety Requirements
+- Databases may get crushed at any certain time due to virus or operating system failure. Therefore, it is required to take the database backup so that the database is not lost.
+- Implement multi-factor authentication for user login and high-risk transactions to enhance the security of user accounts.
+- Enforce strong password policies, including minimum length, complexity requirements, and regular password updates to prevent unauthorized access due to weak or compromised passwords.
+
+#### 4.2.3 Security Requirements
+- Secure Access: Use strong passwords and multiple checks for user logins.
+- Prevent Fraud: Monitor transactions closely and educate users about security.
+- Data Protection: Encrypt sensitive information during transmission and storage.
+
+#### 4.2.4 Software Quality Attributes
+- Security: The system will ensure the confidentiality, integrity, and availability of user data and transactions.
+- Performance: The system will provide responsive and efficient performance, especially during peak usage times.
+- Reliability: The system will be highly reliable, minimizing downtime and ensuring consistent availability.
+- Usability: The interface will be user-friendly, ensuring easy navigation and accessibility.
+- Accuracy: Ensure accurate processing of financial transactions and account balances.
+- Scalability: The system should be able to handle an increasing number of users and transactions without performance degradation.
+
+#### 4.2.5 Business Rules
+- User Registration: Individuals must provide accurate and verifiable information during the registration process.
+- Login Credentials: Users must create and safeguard unique login credentials (username and password).
+- Account Information Update: Users are responsible for keeping their account information up-to-date.
+- Account Balances: Users can check their account balances at any time.
+- Transaction Authorization: Users must authorize financial transactions using secure methods.
+- Funds Transfer Limits: Set transaction limits based on user profiles and account types.
+- Security Alerts: Notify users of any suspicious account activities or security breaches.
+- Bill Payment Authorization: Users can authorize the system to make bill payments on their behalf.
+- Transaction Cancellation: Users can cancel certain transactions within a specified time frame.
+- Customer Support: Provide customer support for account-related queries and issue resolution.
+- Data Privacy: Safeguard user data and adhere to data protection laws and regulations.
+- Accessibility: Ensure that the online banking system is accessible to users with disabilities.
+
+
+
