@@ -10,7 +10,7 @@ The purpose of the "Online Banking System" project is to establish a secure, eff
 
 - **Bold text:** Used for section headings and to emphasize important terms.
 - *Italic text:* Used for citations, document titles, and to highlight specific points.
-- `Monospace text:` Used for code snippets, file paths, and technical terms.
+- Monospace text: Used for code snippets, file paths, and technical terms.
 
 ### 1.2.2 Priority Notation
 
