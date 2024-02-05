@@ -1,7 +1,7 @@
-**Date:** 5th February, 2024  
-**Location:** Google Meet  
-**Frequency:** Daily  
-**Meeting length:** 15 minutes  
+********Date:** 5th February, 2024  ******
+********Location:** Google Meet  ******
+********Frequency:** Daily  ******
+********Meeting length:** 15 minutes  ******
 
 **Daily Task Progress:**
 1. EV - Created form for updating customer and their information.
