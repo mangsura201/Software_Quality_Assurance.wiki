@@ -1,4 +1,4 @@
-**Date:** 5th February 2024  
+**Date:** 5th February, 2024  
 **Location:** Google Meet  
 **Frequency:** Daily  
 **Meeting length:** 15 minutes  
