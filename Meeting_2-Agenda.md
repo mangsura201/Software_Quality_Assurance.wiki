@@ -12,15 +12,6 @@ Google Meet
 
 ---
 
-## Attendees
-- Israt Jahan Eva (EV)
-- Simita Biswas (SM)
-- Sayma Akter Rupa (RP)
-- Mangsura Kabir Oni (ON)
-- Shifati Rabbi (SF)
-
----
-
 ## Time
 - Start: 12:00 AM
 - End: 1:00 PM
