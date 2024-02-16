@@ -20,10 +20,11 @@ There are two popular naming conventions used in programming for naming variable
     - Example: myAccount, calculateTotalAmount, savingsAccount
 
 In both cases, spaces and special characters are typically avoided, and the focus is on creating a readable and consistent naming convention.
-3. **Snake Casing**
-    -Snake case (stylized as snake_case) is the naming convention in which each space is replaced with an underscore (_) character, and words are written in lowercase. It is a commonly used naming convention in computing.
-    -Example: calculate_total_amount, add_customer
 
+3. **Snake Casing**
+    - Snake case (stylized as snake_case) is the naming convention in which each space is replaced with an underscore (_) character, and words are written in lowercase. 
+    - It is a commonly used naming convention in computing.
+    - Example: calculate_total_amount, add_customer
 
 - We prefer to use Pascal Casing for classes and Snake Casing for functions as the naming convention in our project.
 
