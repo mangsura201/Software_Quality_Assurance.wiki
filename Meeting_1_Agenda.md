@@ -4,14 +4,6 @@
 **Date:** 28th November 2023  
 **Location:** CSE-103
 
-## Attendees
-
-- Israt Jahan Eva (EV)
-- Simita Biswas (SM)
-- Sayma Akter Rupa (RP)
-- Mangsura Kabir Oni (ON)
-- Shifati Rabbi (SF)
-
 **Start Time:** 9:30 am  
 **End Time:** 10:30 am
 
