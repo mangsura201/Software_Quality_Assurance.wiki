@@ -18,6 +18,8 @@ among us.
 - Discussed on doing the proper documentation on our code.
 - finally solve some confusion on this meeting discussion and will try to done the task on 
 time.
+
+
 ##Here are the members of Sprint01:
 -project owner (SF) 
 -scrum master (ON) 
