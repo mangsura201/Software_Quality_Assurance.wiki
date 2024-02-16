@@ -2,7 +2,7 @@
 
 The first important thing to note is that a coding standards document is not about right and wrong. It's not about good and bad or which method is better. A coding standards document's purpose is to make sure that all code is designed, written, and laid out the same to make it easier for a developer to switch from one person's work to another without the needed change of mentality to read someone else's style. It's all about uniformity, and nothing about "Right and wrong".
 
-With that in mind, some things you should clarify in a coding standards document are:
+With that in mind, some things we should clarify in a coding standards document are:
 
 ## Naming Conventions
 
