@@ -14,7 +14,7 @@ Google Meet
 
 ## Time
 - Start: 10:00 PM
-- End: 11:00 PM
+- End: 10:40 PM
 
 ---
 
