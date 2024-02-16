@@ -20,7 +20,7 @@ among us.
 time.
 
 
-##Here are the members of Sprint01:
+## Here are the members of Sprint01:
 -project owner (SF) 
 -scrum master (ON) 
 -team member (All) 
