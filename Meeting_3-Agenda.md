@@ -6,10 +6,6 @@
 
 ---
 
-## Meeting Topic: Discussion on SRS
-
----
-
 **Date:** 5 November, 2023
 
 **Start Time:** 9:00 AM
@@ -20,9 +16,5 @@
 
 ---
 
-**Attendees:**
-- Israt Jahan Eva (EV)
-- Simita Biswas (SM)
-- Sayma Akter Rupa (RP)
-- Mangsura Kabir Oni (ON)
-- Shifati Rabbi (SF)
+**Meeting Topic:**
+- Discussion on SRS
