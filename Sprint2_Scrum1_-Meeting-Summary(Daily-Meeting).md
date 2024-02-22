@@ -7,11 +7,11 @@
 
 ****Team Members****
 
- Israt Jahan Eva (EV)     
- Simita Biswas (SM)
- Sayma Akter Rupa (RP)
- Mangsura Kabir Oni (ON) 
- Shifati Rabbi (SF)
+ **Israt Jahan Eva (EV) **    
+ **Simita Biswas (SM)**
+ **Sayma Akter Rupa (RP)**
+ **Mangsura Kabir Oni (ON) **
+ **Shifati Rabbi (SF)**
 
 ## Daily Task Progress
 - **Assigned Task:**
