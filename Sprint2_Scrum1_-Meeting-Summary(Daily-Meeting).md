@@ -6,11 +6,12 @@
 
 
 ****Team Members****
-1. **EV** - Created form for updating customer and their information.
-2. **SM** - Completed login task and handling logout task.
-3. **RP** - Created HTML file to view all customers.
-4. **ON** - Created HTML file and forms for adding new customers.
-5. **SF** - Completed project creation task.
+#   ID ---        Name
+## 348 ---  Israt Jahan Eva (EV)     
+## 350 ---  Simita Biswas (SM)
+## 352 ---  Sayma Akter Rupa (RP)
+## 356 ---  Mangsura Kabir Oni (ON) 
+## 371 ---  Shifati Rabbi (SF)
 
 ## Daily Task Progress
 - **Assigned Task:**
