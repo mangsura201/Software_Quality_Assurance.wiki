@@ -5,7 +5,7 @@
 - **Meeting Length:** 25 minutes
 
 
-##Team Members
+***Team Members***
 1. **EV** - Created form for updating customer and their information.
 2. **SM** - Completed login task and handling logout task.
 3. **RP** - Created HTML file to view all customers.
