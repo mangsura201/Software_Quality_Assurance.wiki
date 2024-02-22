@@ -6,12 +6,12 @@
 
 
 ****Team Members****
-#   ID ---        Name
-## 348 ---  Israt Jahan Eva (EV)     
-## 350 ---  Simita Biswas (SM)
-## 352 ---  Sayma Akter Rupa (RP)
-## 356 ---  Mangsura Kabir Oni (ON) 
-## 371 ---  Shifati Rabbi (SF)
+
+ Israt Jahan Eva (EV)     
+ Simita Biswas (SM)
+ Sayma Akter Rupa (RP)
+ Mangsura Kabir Oni (ON) 
+ Shifati Rabbi (SF)
 
 ## Daily Task Progress
 - **Assigned Task:**
