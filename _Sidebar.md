@@ -1,22 +1,23 @@
 **Resources**
 
-1. Documentation
+1. TDD testing report
 [![Button Icon]][Link-1]
 <!----------------------------------------------------------------------------->
-[Link-1]: https://github.com/mangsura201/Software_Quality_Assurance/blob/integration_branch/docs/_build/html/index.html
+[Link-1]: 
 <!---------------------------------[ Buttons ]--------------------------------->
-[Button Icon]: https://img.shields.io/badge/Download-Blue?style=for-the-badge&logoColor=white&color=blue
+[Button Icon]:  https://img.shields.io/badge/Download-Blue?style=for-the-badge&logoColor=white&color=blue
 
 
-
-2. TDD Report
+2. Unit testing report
 [![Button Icon]][Link-2]
 <!----------------------------------------------------------------------------->
-[Link-1]: https://github.com/mangsura201/Software_Quality_Assurance/blob/integration_branch/docs/_build/html/index.html
+[Link-2]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/unit_testing.pdf
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
 
-
-3. Documentation Tool: Sphinx
+3. Unit & TDD Testing tools <br/>
 [![Button Icon]][Link-3]
 <!----------------------------------------------------------------------------->
-[Link-1]: https://github.com/mangsura201/Software_Quality_Assurance/blob/integration_branch/docs/_build/html/index.html
-
+[Link-3]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Testing_Tool.pdf
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
