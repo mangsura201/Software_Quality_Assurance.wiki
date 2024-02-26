@@ -1,8 +1,3 @@
-**Resources**
-
-1. TDD testing report
-[![Button Icon]][Link-1]
-<!----------------------------------------------------------------------------->
 ## Sidebar
 
 - [Home](home.md)
