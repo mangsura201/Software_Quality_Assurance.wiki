@@ -4,12 +4,14 @@
  **Frequency: Daily**
  **Meeting Length: 30 minutes*
 
-Team Members
-Simita Biswas (SM)
-Sayma Akter Rupa (RP)
-Israt Jahan Eva (EV)
-Shifati Rabbi (SF)
-Mangsura Kabir Oni (ON)
+Team Members:
+ 1. Simita Biswas (SM)
+ 2. Sayma Akter Rupa (RP)
+ 3. Israt Jahan Eva (EV)
+ 4. Shifati Rabbi (SF)
+ 5. Mangsura Kabir Oni (ON)
+***
+
 
 
 ### **Daily Task Progress**
