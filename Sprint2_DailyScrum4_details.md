@@ -1,8 +1,8 @@
-Meeting Agenda
-Date: 25 February, 2024
-Location: Google Meet
-Frequency: Daily
-Meeting Length: 30 minutes
+** Meeting Agenda**
+ **Date: 25 February, 2024**
+ **Location: Google Meet**
+ **Frequency: Daily**
+ **Meeting Length: 30 minutes*
 
 Team Members
 Simita Biswas (SM)
@@ -10,9 +10,9 @@ Sayma Akter Rupa (RP)
 Israt Jahan Eva (EV)
 Shifati Rabbi (SF)
 Mangsura Kabir Oni (ON)
-***
 
-**Daily Task Progress**
+
+### **Daily Task Progress**
 
 ## _Assigned Task:_
 RP- Complete the assigned task and work on TDD and integration testing one of the part.
